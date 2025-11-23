@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|f:\\espe\\sexto semestre p3\\29345_aplicacionesdistribuidas\\proyectof\\proyectos_completo\\proyecto-v1\\proyecto-v1\\bancos\\asiento_contable_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\bancos\\asiento_contable_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\bancos\\asiento_contable_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\bancos\\asiento_contable_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|f:\\espe\\sexto semestre p3\\29345_aplicacionesdistribuidas\\proyectof\\proyectos_completo\\proyecto-v1\\proyecto-v1\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|f:\\espe\\sexto semestre p3\\29345_aplicacionesdistribuidas\\proyectof\\proyectos_completo\\proyecto-v1\\proyecto-v1\\cxc\\cobradores_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\cxc\\cobradores_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|f:\\espe\\sexto semestre p3\\29345_aplicacionesdistribuidas\\proyectof\\proyectos_completo\\proyecto-v1\\proyecto-v1\\modelos\\modeloscomunes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\modelos\\modeloscomunes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\cxc\\cobradores_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A607C039-C447-450D-B28D-1B0922FAFFF1}|proyecto-v1\\proyecto-v1.csproj|solutionrelative:proyecto-v1\\cxc\\cobradores_list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "asiento_contable_list.cs",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "ToolTip": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "RelativeToolTip": "proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBsAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:19:14.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "asiento_contable_list.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\Bancos\\asiento_contable_list.cs",
+              "ToolTip": "D:\\Proyectos\\proyecto-v1\\proyecto-v1\\Bancos\\asiento_contable_list.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:14:02.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ModelosComunes.cs",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\Modelos\\ModelosComunes.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\Modelos\\ModelosComunes.cs",
+              "ToolTip": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\Modelos\\ModelosComunes.cs",
+              "RelativeToolTip": "proyecto-v1\\Modelos\\ModelosComunes.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAKcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:52:30.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cobradores_list.cs",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\CxC\\cobradores_list.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\CxC\\cobradores_list.cs",
+              "ToolTip": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\CxC\\cobradores_list.cs",
+              "RelativeToolTip": "proyecto-v1\\CxC\\cobradores_list.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:32:44.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "cobradores_list.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\CxC\\cobradores_list.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\CxC\\cobradores_list.cs",
+              "ToolTip": "D:\\Proyectos\\proyecto-v1\\proyecto-v1\\CxC\\cobradores_list.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:32:41.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "principal.cs",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\principal.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\principal.cs",
+              "ToolTip": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\principal.cs",
+              "RelativeToolTip": "proyecto-v1\\principal.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAlwJ4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:19:48.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "principal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESPE\\Sexto semestre p3\\29345_AplicacionesDistribuidas\\ProyectoF\\Proyectos_Completo\\proyecto-v1\\proyecto-v1\\principal.cs",
+              "RelativeDocumentMoniker": "proyecto-v1\\principal.cs",
+              "ToolTip": "D:\\Proyectos\\proyecto-v1\\proyecto-v1\\principal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:19:08.007Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

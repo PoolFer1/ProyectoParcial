@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Bancos\asiento_contable_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\cuentas_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\cuentas_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\Transacciones\transacciones_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\Transacciones\transacciones_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="clientes\clientes-lista.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="clientes\cliente_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\cobradores_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\cobradores_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\formas_pago_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\formas_pago_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\pagos_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CxC\reportes_cxc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="facturacion\facturacion_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="facturacion\facturacion_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="facturacion\factura_detalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Productos\kardex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="principal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Productos\productos_insert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Productos\productos_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\users_insertar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
