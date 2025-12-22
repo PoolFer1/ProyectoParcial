@@ -380,7 +380,6 @@ namespace ProyectoServidor
                             serverResponse = new ServerResponse { Exito = exito, Mensaje = exito ? "Cobrador registrado" : "Error al guardar" };
                         }
                         break;
-                        break;
 
                     case "CC_COBRADOR_ACTUALIZAR":
                         {

@@ -62,3 +62,4 @@ F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\ProyectoF\Proyectos_Com
 F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\ProyectoF\Proyectos_Completo\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.pdb
 F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\ProyectoF\Proyectos_Completo\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.genruntimeconfig.cache
 F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\ProyectoF\Proyectos_Completo\ProyectoServidor\obj\Debug\net8.0\ref\ProyectoServidor.dll
+F:\ESPE\Sexto semestre p3\29345_AplicacionesDistribuidas\ProyectoF\Proyectos_Completo\ProyectoServidor\obj\Debug\net8.0\ProyectoServidor.sourcelink.json

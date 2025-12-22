@@ -92,6 +92,11 @@ namespace ProyectoServidor.DAL
                         cmd.Parameters.Add(new OracleParameter("pEmail", cobrador.Email ?? ""));
 
                         int rowsAffected = cmd.ExecuteNonQuery();
+                        if (rowsAffected > 0)
+                        {
+                            RegistrarLog_PFCC($"Cobrador_PFCC ingresado", conn);
+                            return true;
+                        }
                         return rowsAffected > 0;
                     }
                 }
@@ -153,6 +158,11 @@ namespace ProyectoServidor.DAL
                     {
                         cmd.Parameters.Add(new OracleParameter("pId", id));
                         int rowsAffected = cmd.ExecuteNonQuery();
+                        if (rowsAffected > 0)
+                        {
+                            RegistrarLog_PFCC($"Eliminación Cobrador N° {id}_PFCC", conn);
+                            return true;
+                        }
                         return rowsAffected > 0;
                     }
                 }
@@ -186,6 +196,27 @@ namespace ProyectoServidor.DAL
             {
                 Console.WriteLine($"Error al cambiar estado de cobrador: {ex.Message}");
                 return false;
+            }
+        }
+
+
+        public void RegistrarLog_PFCC(string actividad_PFCC, OracleConnection conn)
+        {
+            try
+            {
+                string query = @"INSERT INTO Log_PFCC (ACTIVIDAD_PFCC, FECHA_PFCC, HORA_PFCC)
+                                VALUES (:pActividad, :pFecha, :pHora)"; 
+                using (var cmd = new OracleCommand(query, conn))
+                {
+                    cmd.Parameters.Add(new OracleParameter("pActividad", actividad_PFCC));
+                    cmd.Parameters.Add(new OracleParameter("pFecha", DateTime.Now.Date));
+                    cmd.Parameters.Add(new OracleParameter("pHora", DateTime.Now.ToString("HH:mm:ss")));
+                    cmd.ExecuteNonQuery();
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error al registrar log PFCC: {ex.Message}");
             }
         }
     }
